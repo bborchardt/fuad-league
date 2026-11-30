@@ -119,3 +119,5 @@ Milton: 1 year").
 - 2026-11-26 17:52 UTC: Set Jason Sanders to 1 year (blind bid comment "1 year").
 - 2026-11-26 17:52 UTC: Set Justice Hill to 1 year (post "Hill: 1 year").
 - 2026-11-27 17:36 UTC: Set Mac Jones to 5 years (post "Jones: 5 years").
+- 2026-11-30 20:28 UTC: Charged $4 to Not 100% A Dick for Isaiah Bond (4yrs@1, 11/29), and cleared the player's contract.
+- 2026-11-30 20:28 UTC: Set Dohnte Meyers to 2 years (post "Meyers: 2 years").
