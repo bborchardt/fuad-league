@@ -12,6 +12,9 @@
 name: Daily chores
 
 on:
+  schedule:
+    # 07:37 UTC: after MFL's overnight processing, before most members are up in the US
+    - cron: "37 7 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
