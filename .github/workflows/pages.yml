@@ -1,0 +1,46 @@
+# Publishes league-data's data/ folder (franchise snapshots, team icon stills) at
+# https://<owner>.github.io/<repository>/data/, where the site reads it (the league's settings file's
+# `data`). Runs from the daily job when it has something new, and on demand.
+# Building and deploying are separate jobs, as GitHub's template has them, so a failed deploy re-runs
+# alone ("Re-run failed jobs") with what was built.
+name: Publish data
+
+on:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: league-data
+      - name: Only data/
+        run: |
+          mkdir -p site/data
+          if [ -d data ]; then cp -R data/. site/data/; else echo "league-data has no data/ folder yet"; fi
+          ls site/data
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
