@@ -121,3 +121,6 @@ Milton: 1 year").
 - 2026-11-27 17:36 UTC: Set Mac Jones to 5 years (post "Jones: 5 years").
 - 2026-11-30 20:28 UTC: Charged $4 to Not 100% A Dick for Isaiah Bond (4yrs@1, 11/29), and cleared the player's contract.
 - 2026-11-30 20:28 UTC: Set Dohnte Meyers to 2 years (post "Meyers: 2 years").
+- 2026-12-02 02:04 UTC: League rules: So your saying there’s a chance? started injured/suspended player Brock Purdy in week 12!
+- 2026-12-02 02:04 UTC: League rules: We Made a Kicker started injured/suspended player Bhayshul Tuten in week 12!
+- 2026-12-02 02:04 UTC: Backup starters: The Fighting Injured Reserves!, week 12: Mike Evans was active, so Tony Pollard wasn't started for him.
