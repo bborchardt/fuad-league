@@ -47,6 +47,8 @@ on:
 permissions:
   contents: write
   actions: write
+  # the "Needs the commissioner" issue (fuadmflsite's jobs/commissioner-issue.mjs)
+  issues: write
 
 concurrency:
   # a dry run waiting here would otherwise replace a scheduled run waiting here
@@ -59,6 +61,7 @@ jobs:
     permissions:
       contents: write
       actions: write
+      issues: write
     with:
       league: ${{ vars.MFL_LEAGUE_ID }}
       host: ${{ vars.MFL_HOST }}
