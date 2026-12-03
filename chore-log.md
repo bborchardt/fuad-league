@@ -126,3 +126,6 @@ Milton: 1 year").
 - 2026-12-02 02:04 UTC: Backup starters: The Fighting Injured Reserves!, week 12: Mike Evans was active, so Tony Pollard wasn't started for him.
 - 2026-12-02 04:54 UTC: League rules: So your saying there’s a chance? started injured/suspended player Brock Purdy in week 12!
 - 2026-12-02 04:54 UTC: League rules: We Made a Kicker started injured/suspended player Bhayshul Tuten in week 12!
+- 2026-12-03 02:05 UTC: League rules: So your saying there’s a chance? started injured/suspended player Brock Purdy in week 12!
+- 2026-12-03 02:05 UTC: League rules: We Made a Kicker started injured/suspended player Bhayshul Tuten in week 12!
+- 2026-12-03 02:05 UTC: Charged $2 to We Made a Kicker for Tua Tagovailoa (1yrs@3, 12/02), and cleared the player's contract.
