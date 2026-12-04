@@ -131,3 +131,14 @@ Milton: 1 year").
 - 2026-12-03 02:05 UTC: Charged $2 to We Made a Kicker for Tua Tagovailoa (1yrs@3, 12/02), and cleared the player's contract.
 - 2026-12-03 03:39 UTC: League rules: So your saying there’s a chance? started injured/suspended player Brock Purdy in week 12!
 - 2026-12-03 03:39 UTC: League rules: We Made a Kicker started injured/suspended player Bhayshul Tuten in week 12!
+- 2026-12-04 02:51 UTC: League rules: So your saying there’s a chance? started injured/suspended player Brock Purdy in week 12!
+- 2026-12-04 02:51 UTC: League rules: We Made a Kicker started injured/suspended player Bhayshul Tuten in week 12!
+- 2026-12-04 02:51 UTC: Charged $3 to So your saying there’s a chance? for Daniel Carlson (3yrs@1, 12/03), and cleared the player's contract.
+- 2026-12-04 02:51 UTC: Charged $1 to The Obliterators  for Spencer Shrader (1yrs@1, 12/03), and cleared the player's contract.
+- 2026-12-04 02:51 UTC: Charged $1 to Smooth City Styles! for Chase McLaughlin (1yrs@1, 12/03), and cleared the player's contract.
+- 2026-12-04 02:51 UTC: Set Ryan Fitzgerald to 1 year (no length stated: the default).
+- 2026-12-04 02:51 UTC: Set Spencer Rattler to 1 year (no length stated: the default).
+- 2026-12-04 02:51 UTC: Set Drew Stevens to 1 year (no length stated: the default).
+- 2026-12-04 02:51 UTC: Set Colby Parkinson to 1 year (no length stated: the default).
+- 2026-12-04 02:51 UTC: Recorded "Most Points Week 12" $15.00 to Cool Runnings.
+- 2026-12-04 02:51 UTC: Updated the team icons of All Hands on Beck, So your saying there’s a chance?, The Obliterators , Smooth City Styles!, Golden Ratio, We Made a Kicker, The Fighting Injured Reserves!, Not 100% A Dick, The Wheelchair Massacre.
