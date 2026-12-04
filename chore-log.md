@@ -144,3 +144,5 @@ Milton: 1 year").
 - 2026-12-04 02:51 UTC: Updated the team icons of All Hands on Beck, So your saying there’s a chance?, The Obliterators , Smooth City Styles!, Golden Ratio, We Made a Kicker, The Fighting Injured Reserves!, Not 100% A Dick, The Wheelchair Massacre.
 - 2026-12-04 06:48 UTC: League rules: So your saying there’s a chance? started injured/suspended player Brock Purdy in week 12!
 - 2026-12-04 06:48 UTC: League rules: We Made a Kicker started injured/suspended player Bhayshul Tuten in week 12!
+- 2026-12-04 16:21 UTC: League rules: So your saying there’s a chance? started injured/suspended player Brock Purdy in week 12!
+- 2026-12-04 16:21 UTC: League rules: We Made a Kicker started injured/suspended player Bhayshul Tuten in week 12!
