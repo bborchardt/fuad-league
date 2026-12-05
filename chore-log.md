@@ -146,3 +146,7 @@ Milton: 1 year").
 - 2026-12-04 06:48 UTC: League rules: We Made a Kicker started injured/suspended player Bhayshul Tuten in week 12!
 - 2026-12-04 16:21 UTC: League rules: So your saying there’s a chance? started injured/suspended player Brock Purdy in week 12!
 - 2026-12-04 16:21 UTC: League rules: We Made a Kicker started injured/suspended player Bhayshul Tuten in week 12!
+- 2026-12-05 16:32 UTC: League rules: So your saying there’s a chance? started injured/suspended player Brock Purdy in week 12!
+- 2026-12-05 16:32 UTC: League rules: We Made a Kicker started injured/suspended player Bhayshul Tuten in week 12!
+- 2026-12-05 16:32 UTC: Charged $5 to Golden Ratio for Erick All (5yrs@1, 12/04), and cleared the player's contract.
+- 2026-12-05 16:32 UTC: Set Sam Roush to 5 years (post "Roush: 5 years").
