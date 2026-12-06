@@ -153,3 +153,5 @@ Milton: 1 year").
 - 2026-12-06 16:34 UTC: League rules: So your saying there’s a chance? started injured/suspended player Brock Purdy in week 12!
 - 2026-12-06 16:34 UTC: League rules: We Made a Kicker started injured/suspended player Bhayshul Tuten in week 12!
 - 2026-12-06 16:34 UTC: Charged $3 to Not 100% A Dick for Marvin Mims (3yrs@2, 12/05), and cleared the player's contract.
+- 2026-12-06 18:12 UTC: League rules: So your saying there’s a chance? started injured/suspended player Brock Purdy in week 12!
+- 2026-12-06 18:12 UTC: League rules: We Made a Kicker started injured/suspended player Bhayshul Tuten in week 12!
