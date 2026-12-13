@@ -165,3 +165,4 @@ Milton: 1 year").
 - 2026-12-11 00:35 UTC: Set Andy Dalton to 1 year (no length stated: the default).
 - 2026-12-11 00:35 UTC: Set Spencer Shrader to 1 year (no length stated: the default).
 - 2026-12-12 00:46 UTC: Recorded "Most Points Week 13" $15.00 to We Made a Kicker.
+- 2026-12-13 23:04 UTC: Charged $1 to Not 100% A Dick for Alvin Kamara (1yrs@2, 12/12), and cleared the player's contract.
