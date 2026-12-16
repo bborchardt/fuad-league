@@ -166,3 +166,13 @@ Milton: 1 year").
 - 2026-12-11 00:35 UTC: Set Spencer Shrader to 1 year (no length stated: the default).
 - 2026-12-12 00:46 UTC: Recorded "Most Points Week 13" $15.00 to We Made a Kicker.
 - 2026-12-13 23:04 UTC: Charged $1 to Not 100% A Dick for Alvin Kamara (1yrs@2, 12/12), and cleared the player's contract.
+- 2026-12-16 03:07 UTC: Charged $3 to All Hands on Beck for Ray Davis (3yrs@1, 12/15), and cleared the player's contract.
+- 2026-12-16 03:07 UTC: Charged $3 to All Hands on Beck for Troy Franklin (3yrs@1, 12/15), and cleared the player's contract.
+- 2026-12-16 03:07 UTC: Charged $7 to All Hands on Beck for Chris Godwin (1yrs@16, 12/15), and cleared the player's contract.
+- 2026-12-16 03:07 UTC: Charged $2 to All Hands on Beck for Kendre Miller (2yrs@1, 12/15), and cleared the player's contract.
+- 2026-12-16 03:07 UTC: Backup starters: We Made a Kicker, week 14: Kyle Pitts was active, so Mark Andrews wasn't started for him.
+- 2026-12-16 03:07 UTC: Backup starters: The Fighting Injured Reserves!, week 14: Mike Evans was active, so Chris Olave wasn't started for him.
+- 2026-12-16 03:07 UTC: Backup starters: Not 100% A Dick, week 14: Joe Burrow was active, so Kirk Cousins wasn't started for him.
+- 2026-12-16 03:07 UTC: Backup starters: Not 100% A Dick, week 14: Brock Bowers was active, so RJ Harvey wasn't started for him.
+- 2026-12-16 03:07 UTC: Backup starters: Not 100% A Dick, week 14: Matthew Golden was active, so Khalil Shakir wasn't started for him.
+- 2026-12-16 03:07 UTC: Anti-tanking: checked week 14: nothing found.
