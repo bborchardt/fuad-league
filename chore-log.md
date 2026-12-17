@@ -176,3 +176,7 @@ Milton: 1 year").
 - 2026-12-16 03:07 UTC: Backup starters: Not 100% A Dick, week 14: Brock Bowers was active, so RJ Harvey wasn't started for him.
 - 2026-12-16 03:07 UTC: Backup starters: Not 100% A Dick, week 14: Matthew Golden was active, so Khalil Shakir wasn't started for him.
 - 2026-12-16 03:07 UTC: Anti-tanking: checked week 14: nothing found.
+- 2026-12-17 14:34 UTC: Charged $1 to Not 100% A Dick for Jameis Winston (1yrs@2, 12/16), and cleared the player's contract.
+- 2026-12-17 14:34 UTC: Set Sean Tucker to 1 year (blind bid comment "1 yr
+Tucker: 1 year
+Sanders: 1 year").
