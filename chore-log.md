@@ -180,3 +180,8 @@ Milton: 1 year").
 - 2026-12-17 14:34 UTC: Set Sean Tucker to 1 year (blind bid comment "1 yr
 Tucker: 1 year
 Sanders: 1 year").
+- 2026-12-18 14:20 UTC: Recorded "Most Points Week 14" $15.00 to Smooth City Styles!.
+- 2026-12-18 14:20 UTC: Recorded "All-play (73-52-1)" $15.75 to The Fighting Injured Reserves!.
+- 2026-12-18 14:20 UTC: Recorded "All-play (107-19)" $66.00 to Smooth City Styles!.
+- 2026-12-18 14:20 UTC: Recorded "All-play (78-47-1)" $23.25 to Not 100% A Dick.
+- 2026-12-18 14:20 UTC: Recorded "All-play (78-47-1)" $23.25 to Golden Ratio.
