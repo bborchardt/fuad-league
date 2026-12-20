@@ -71,6 +71,7 @@ jobs:
       payouts: ${{ vars.PAYOUTS }}
       rfa_salaries: ${{ vars.RFA_SALARIES }}
       backup_starters: ${{ vars.BACKUP_STARTERS }}
+      ir_activations: ${{ vars.IR_ACTIVATIONS }}
       dry_run: ${{ inputs.dry_run == true }}
       dry_run_league: ${{ inputs.league || '' }}
       dry_run_host: ${{ inputs.host || '' }}
