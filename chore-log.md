@@ -192,3 +192,7 @@ Sanders: 1 year").
 - 2026-12-21 17:09 UTC: League rules: Moving him back would put The Wheelchair Massacre at 31 players, over the roster limit!
 - 2026-12-21 17:09 UTC: Charged $1 to We Made a Kicker for Chris Boswell (1yrs@1, 12/20), and cleared the player's contract.
 - 2026-12-21 17:09 UTC: Set Chase McLaughlin to 1 year (post "McLaughlin: 1 year").
+- 2026-12-22 15:16 UTC: League rules: The Wheelchair Massacre has Malik Willis on injured reserve, but the NFL doesn't list him on IR: move him to the active roster!
+- 2026-12-22 15:16 UTC: League rules: Moving him back would put The Wheelchair Massacre at 31 players, over the roster limit!
+- 2026-12-22 15:16 UTC: Backup starters: Not 100% A Dick, week 15: Zach Charbonnet was active, so RJ Harvey wasn't started for him.
+- 2026-12-22 15:16 UTC: Backup starters: Not 100% A Dick, week 15: Brock Bowers was active, so Sean Tucker wasn't started for him.
