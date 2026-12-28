@@ -199,3 +199,5 @@ Sanders: 1 year").
 - 2026-12-23 15:08 UTC: League rules: The Wheelchair Massacre has Malik Willis on injured reserve, but the NFL doesn't list him on IR: move him to the active roster!
 - 2026-12-23 15:08 UTC: League rules: Moving him back would put The Wheelchair Massacre at 31 players, over the roster limit!
 - 2026-12-25 15:06 UTC: Charged $2 to Not 100% A Dick for Myles Price (2yrs@1, 12/24), and cleared the player's contract.
+- 2026-12-28 18:06 UTC: Charged $1 to Golden Ratio for Jauan Jennings (1yrs@2, 12/28), and cleared the player's contract.
+- 2026-12-28 18:06 UTC: Backup starters: set The Fighting Injured Reserves!'s week 16 lineup: DeVonta Smith started for Mike Evans, who was inactive.
