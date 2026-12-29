@@ -201,3 +201,4 @@ Sanders: 1 year").
 - 2026-12-25 15:06 UTC: Charged $2 to Not 100% A Dick for Myles Price (2yrs@1, 12/24), and cleared the player's contract.
 - 2026-12-28 18:06 UTC: Charged $1 to Golden Ratio for Jauan Jennings (1yrs@2, 12/28), and cleared the player's contract.
 - 2026-12-28 18:06 UTC: Backup starters: set The Fighting Injured Reserves!'s week 16 lineup: DeVonta Smith started for Mike Evans, who was inactive.
+- 2026-12-29 15:56 UTC: Backup starters: Not 100% A Dick, week 16: Brock Bowers was active, so Khalil Shakir wasn't started for him.
