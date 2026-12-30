@@ -202,3 +202,5 @@ Sanders: 1 year").
 - 2026-12-28 18:06 UTC: Charged $1 to Golden Ratio for Jauan Jennings (1yrs@2, 12/28), and cleared the player's contract.
 - 2026-12-28 18:06 UTC: Backup starters: set The Fighting Injured Reserves!'s week 16 lineup: DeVonta Smith started for Mike Evans, who was inactive.
 - 2026-12-29 15:56 UTC: Backup starters: Not 100% A Dick, week 16: Brock Bowers was active, so Khalil Shakir wasn't started for him.
+- 2026-12-30 15:30 UTC: Charged $5 to Golden Ratio for Tanner McKee (5yrs@1, 12/29), and cleared the player's contract.
+- 2026-12-30 15:30 UTC: Charged $1 to We Made a Kicker for Andy Dalton (1yrs@1, 12/29), and cleared the player's contract.
