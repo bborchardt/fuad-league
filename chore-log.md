@@ -204,3 +204,7 @@ Sanders: 1 year").
 - 2026-12-29 15:56 UTC: Backup starters: Not 100% A Dick, week 16: Brock Bowers was active, so Khalil Shakir wasn't started for him.
 - 2026-12-30 15:30 UTC: Charged $5 to Golden Ratio for Tanner McKee (5yrs@1, 12/29), and cleared the player's contract.
 - 2026-12-30 15:30 UTC: Charged $1 to We Made a Kicker for Andy Dalton (1yrs@1, 12/29), and cleared the player's contract.
+- 2026-12-31 15:40 UTC: Charged $1 to We Made a Kicker for Demario Douglas (1yrs@2, 12/30), and cleared the player's contract.
+- 2026-12-31 15:40 UTC: Set Cade Klubnik to 5 years (blind bid comment "5 years").
+- 2026-12-31 15:40 UTC: Set Brevyn Spann-Ford to 2 years (blind bid comment "Spann-Ford: 2 years").
+- 2026-12-31 15:40 UTC: Set Savion Williams to 3 years (blind bid comment "Williams: 3 years").
